@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    padding: 10px;
+    height: 100vh;
+    display: flex;
+    gap: 10px;
+    border: 2px solid black;
+    width: 100%;
+}
+
+.box{
+    border: 2px solid black;
+    height: 150px;
+}
+
+@media(max-width:778px){
+    .container{
+        flex-direction: column;
+        width: 100%;
+    }
+}
